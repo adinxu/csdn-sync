@@ -1,0 +1,14 @@
+username: your_csdn_username
+cookie_file: ~/.csdn_cookie
+site_dir: ~/path/to/your-jekyll-site
+posts_dir: _posts
+assets_dir: assets/posts
+private_dir: ~/csdn-private-archive
+state_dir: .csdn-sync
+download_images: true
+include_private: true
+include_drafts: false
+request_delay: 1.2
+max_retries: 3
+timeout: 30
+replace_existing: true

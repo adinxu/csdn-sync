@@ -1,0 +1,6 @@
+# local secrets & config
+.csdn/
+config.yaml
+# python
+__pycache__/
+*.pyc
